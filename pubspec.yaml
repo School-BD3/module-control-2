@@ -1,5 +1,5 @@
 name: flutter_search_history
-description: Search history example using SharedPreferences.
+description: Search history and file-based notes Flutter app.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,6 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   shared_preferences: ^2.3.2
+  path_provider: ^2.1.5
 
 dev_dependencies:
   flutter_test:
